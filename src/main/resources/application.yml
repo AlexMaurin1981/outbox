@@ -1,0 +1,22 @@
+
+spring:
+  config:
+    import:
+      - classpath:config/resilience4j-cb.yml
+
+# Retry
+  outbox:
+    retry:
+      delay: 50
+      maxRetries : 2
+      maxDelay : 2000
+      multiplier : 2
+
+
+#Retry Budget
+  budget:
+    ratio: 0.1
+
+
+
+
